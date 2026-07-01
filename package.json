@@ -1,0 +1,41 @@
+{
+  "name": "mobile-permission-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mock mobile permission states for location, camera, notifications, and photo access without a device",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "mobile-permission-harness": "./bin/mobile-permission-harness.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node test/run-tests.mjs"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "permissions",
+    "mock",
+    "harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dayainow/mobile-permission-harness.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": "^18 || ^20 || >=22"
+  },
+  "license": "MIT"
+}
